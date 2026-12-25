@@ -1,43 +1,19 @@
-<div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0ea5e9&height=180&text=SeHyeon%27s%20Github&animation=&fontColor=ffffff&fontSize=60" />
-</div>
+## 안녕하세요, 백엔드 개발자 조세현입니다 👋
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> ✨ About Me  </h2>  
-<div style="font-weight: 700; font-size: 15px; text-align: left; color: #c9d1d9;">
-    <li> 🎓 정보보호학과 3학년 재학</li>
-    <li> 💻 Spring Boot 기반 백엔드 개발</li>
-</div> 
-</div>
+<a href="https://github.com/SeHyeonCho/github-readme-aquarium">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-aquarium.sehyeoncho.workers.dev/aquarium?username=SeHyeonCho&theme=night&scale=3">
+  <img align="right" width="372" alt="SeHyeonCho의 어항" src="https://github-readme-aquarium.sehyeoncho.workers.dev/aquarium?username=SeHyeonCho&theme=day&scale=3">
+</picture>
+</a>
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🛠️ Stacks </h2> <br> 
-    <div  align= "center"> 
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white">
-        <img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=Github&logoColor=white">
-        <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white">
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white">
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=Spring%20Boot&logoColor=white">
-        <br/>
-        <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=Spring&logoColor=white">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white">
-    </div>
-</div>
+- 정보보호학과 재학 (2028년 2월 졸업 예정)
+- [기술 블로그](https://velog.io/@hy0s2) · [eugene8500@gmail.com](mailto:eugene8500@gmail.com)
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🧑‍💻 Contact </h2> <br> 
-    <div align= "center">
-        <a href="https://cuddly-bugle-7a9.notion.site/23f86b78ea5a80049a02e4ce60e09154?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"></a>
-        <a href="mailto:eugene8500@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-    </div>
-    <br>
-</div>
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🧩 Algorithm level </h2>
-    <div align="center">
-        <a href="https://solved.ac/csws6780">
-            <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=csws6780" alt="Solved.ac 프로필">
-        </a>
-    </div>
-</div>
+<a href="https://solved.ac/csws6780"><img width="210" alt="solved.ac 프로필" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=csws6780"></a>
