@@ -8,7 +8,7 @@
 </a>
 
 - 정보보호학과 재학 (2028년 2월 졸업 예정)
-- [기술 블로그](https://velog.io/@hy0s2) · [eugene8500@gmail.com](mailto:eugene8500@gmail.com)
+- [포트폴리오](https://cuddly-bugle-7a9.notion.site/23f86b78ea5a80049a02e4ce60e09154) · [eugene8500@gmail.com](mailto:eugene8500@gmail.com)
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
